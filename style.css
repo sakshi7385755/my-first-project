@@ -1,22 +1,30 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f4ff;
+    background: linear-gradient(135deg, #ffd6e7, #d9c7ff, #c7f0ff);
     text-align: center;
     margin: 0;
     padding: 30px;
 }
 
 h1 {
-    color: #6c3fc5;
-    font-size: 36px;
+    color: #8e24aa;
+    font-size: 40px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
 }
 
 h2 {
-    color: #2874a6;
-    margin-top: 30px;
+    color: #e91e63;
+    background-color: #fff0f5;
+    padding: 12px;
+    border-radius: 10px;
 }
 
 p {
-    color: #333333;
+    color: #333366;
     font-size: 18px;
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 10px;
 }
